@@ -11,7 +11,7 @@ fi
 # echo "I am continuing..."
 
 echo "Installing MySQL"
-dnf install mysql -y
+dnf install mariadb105 -y
 
 if [ $? -ne 0 ]; then
   echo "Installing MySQL is ... FAILED"
