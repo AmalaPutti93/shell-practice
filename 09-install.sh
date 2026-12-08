@@ -10,12 +10,12 @@ fi
 
 # echo "I am continuing..."
 
-echo "Installing Mysql"
+echo "Installing MySQL"
 dnf install mysql -y
 
 if [ $? -ne 0 ]; then
-  echo "installing MYSQL is ... FAILED"
+  echo "installing MySQL is ... FAILED"
   exit 1
 else
-  echo "Installing MYSQL is ... SUCCESS"
+  echo "Installing MySQL is ... SUCCESS"
   fi
