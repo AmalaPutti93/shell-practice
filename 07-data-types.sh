@@ -9,4 +9,4 @@ echo "sum is: $SUM"
 
 # Array
 MOVIES=("RRR" "VARNASI" "PUSHPA") # index always starts from 0
-echo "Movies are: ${MOVIES[@]}"
+echo "Movies are: ${MOVIES[@]}" 
